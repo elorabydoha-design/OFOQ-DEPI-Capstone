@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OFOK - تسجيل الدخول</title>
+  <link rel="icon" href="/favicon.png">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="authpage">
+    <section class="authintro">
+      <img src="/logo.png" alt="OFOK">
+      <h2>رعاية أسنانك في مكان واحد</h2>
+      <p>اختار الخدمة، قارن بين الدكاترة، واحجز ميعادك في دقيقة.</p>
+      <ul class="perks">
+        <li><span>🦷</span> 12 قسم و70+ خدمة أسنان</li>
+        <li><span>⭐</span> تقييمات حقيقية من المرضى</li>
+        <li><span>📅</span> حجز مؤكد بدون مكالمات</li>
+      </ul>
+    </section>
+
+    <section class="authcard">
+      <div class="seg" role="tablist" aria-label="دخول أو حساب جديد">
+        <button type="button" role="tab" data-mode="login" class="active">تسجيل الدخول</button>
+        <button type="button" role="tab" data-mode="signup">حساب جديد</button>
+      </div>
+
+      <div id="err" aria-live="polite"></div>
+
+      <form id="loginForm">
+        <h1>أهلاً بيك 👋</h1>
+        <div class="field"><label for="l_email">البريد الإلكتروني</label><input id="l_email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="l_password">كلمة المرور</label><input id="l_password" type="password" autocomplete="current-password" required></div>
+        <button class="btn block">دخول</button>
+        <details class="muted" style="font-size:.85rem;margin-top:16px"><summary>حسابات تجريبية</summary>
+          مريض: patient@demo.com<br>دكتور: doctor1@demo.com<br>أدمن: admin@demo.com<br>كلمة المرور: 123456</details>
+      </form>
+
+      <form id="signupForm" hidden>
+        <h1>إنشاء حساب مريض</h1>
+        <div class="field"><label for="s_name">الاسم</label><input id="s_name" required maxlength="80" autocomplete="name"></div>
+        <div class="field"><label for="s_phone">رقم الموبايل</label><input id="s_phone" type="tel" inputmode="tel" maxlength="20" autocomplete="tel"></div>
+        <div class="field"><label for="s_email">البريد الإلكتروني</label><input id="s_email" type="email" required autocomplete="email"></div>
+        <div class="field"><label for="s_password">كلمة المرور (6 حروف على الأقل)</label><input id="s_password" type="password" minlength="6" required autocomplete="new-password"></div>
+        <button class="btn block">إنشاء الحساب</button>
+      </form>
+    </section>
+  </main>
+  <script type="module" src="/auth.js"></script>
+</body>
+</html>
